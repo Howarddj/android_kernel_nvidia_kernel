@@ -364,6 +364,9 @@
 #define  INFOFRAME_HEADER_VERSION(x) (((x) & 0xff) << 8)
 #define  INFOFRAME_HEADER_TYPE(x) (((x) & 0xff) << 0)
 
+#define SOR_HDMI_GENERIC_CTRL 0xa6
+#define SOR_HDMI_GENERIC_HEADER 0xa8
+
 #define SOR_HDMI_ACR_CTRL 0xb1
 
 #define SOR_HDMI_ACR_0320_SUBPACK_LOW 0xb2
